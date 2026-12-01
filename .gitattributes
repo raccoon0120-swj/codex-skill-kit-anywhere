@@ -1,0 +1,5 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+# Snapshot hashes cover the exact installed bytes, including line endings.
+skills/** -text
